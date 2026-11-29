@@ -19,6 +19,11 @@
   "del": 105,
   "pushedAt": "2026-11-08T18:42:09Z"
  },
+ "AuraForge": {
+  "add": 15464,
+  "del": 699,
+  "pushedAt": "2026-11-29T09:54:15Z"
+ },
  "COM": {
   "add": 268,
   "del": 38,
@@ -63,9 +68,9 @@
   "pushedAt": "2026-11-21T14:03:11Z"
  },
  "MekipFeud": {
-  "add": 5409,
-  "del": 177,
-  "pushedAt": "2026-11-25T20:20:34Z"
+  "add": 13672,
+  "del": 2052,
+  "pushedAt": "2026-11-29T09:54:58Z"
  },
  "MekipRules": {
   "add": 0,
@@ -101,14 +106,14 @@
   "pushedAt": "2026-09-18T18:07:37Z"
  },
  "alihancaliskan.com.tr": {
-  "add": 31917,
-  "del": 4500,
-  "pushedAt": "2026-11-24T19:42:32Z"
+  "add": 31965,
+  "del": 4517,
+  "pushedAt": "2026-11-28T13:20:35Z"
  },
  "alihancaliskanx": {
   "add": 1390,
   "del": 790,
-  "pushedAt": "2026-11-27T13:15:36Z"
+  "pushedAt": "2026-11-28T12:31:02Z"
  },
  "am32_firmware": {
   "add": 5328,
