@@ -36,7 +36,7 @@ text, tspan {white-space: pre;}
 <text x="26" y="582" fill="#24292f" xml:space="preserve">           ╩ ╩ ╩═╝ ╩ ╩ ╩ ╩ ╩ ╝╚╝</text>
 <text x="488" y="42" fill="#24292f" font-weight="bold">alihan@caliskan</text>
 <text x="488" y="62" class="cc">---------------------------------------------------------</text>
-<text x="488" y="82" fill="#24292f" xml:space="preserve"><tspan class="key">Uptime</tspan> <tspan class="cc">...........</tspan> <tspan class="val">7 years, 4 months, 9 days</tspan></text>
+<text x="488" y="82" fill="#24292f" xml:space="preserve"><tspan class="key">Uptime</tspan> <tspan class="cc">...........</tspan> <tspan class="val">7 years, 4 months, 10 days</tspan></text>
 <text x="488" y="102" fill="#24292f" xml:space="preserve"><tspan class="key">OS</tspan> <tspan class="cc">...............</tspan> <tspan class="val">Omarchy (Arch Linux), Windows 11</tspan></text>
 <text x="488" y="122" fill="#24292f" xml:space="preserve"><tspan class="key">Kernel</tspan> <tspan class="cc">...........</tspan> <tspan class="val">Linux 7.2.5-3-omarchy</tspan></text>
 <text x="488" y="142" fill="#24292f" xml:space="preserve"><tspan class="key">Host</tspan> <tspan class="cc">.............</tspan> <tspan class="val">Kocaeli University</tspan></text>
@@ -50,13 +50,13 @@ text, tspan {white-space: pre;}
 <text x="488" y="342" fill="#24292f" xml:space="preserve"><tspan class="key">Field</tspan> <tspan class="cc">............</tspan> <tspan class="val">Embedded systems &amp; autonomous vehicles</tspan></text>
 <text x="488" y="362" fill="#24292f" xml:space="preserve"><tspan class="key">Hobby.SW</tspan> <tspan class="cc">.........</tspan> <tspan class="val">autonomous systems, dotfiles</tspan></text>
 <text x="488" y="382" fill="#24292f" xml:space="preserve"><tspan class="key">Hobby.HW</tspan> <tspan class="cc">.........</tspan> <tspan class="val">STM32, Raspberry Pi</tspan></text>
-<a href="mailto:alihancaliskan@workmail.com"><text x="488" y="422" fill="#24292f" xml:space="preserve"><tspan class="key">Work</tspan> <tspan class="cc">.............</tspan> <tspan class="val">alihancaliskan@workmail.com</tspan></text></a>
+<a href="mailto:alihancaliskan.contact@gmail.com"><text x="488" y="422" fill="#24292f" xml:space="preserve"><tspan class="key">Work</tspan> <tspan class="cc">.............</tspan> <tspan class="val">alihancaliskan.contact@gmail.com</tspan></text></a>
 <a href="https://linkedin.com/in/alihan-caliskan"><text x="488" y="442" fill="#24292f" xml:space="preserve"><tspan class="key">LinkedIn</tspan> <tspan class="cc">.........</tspan> <tspan class="val">alihan-caliskan</tspan></text></a>
 <a href="https://x.com/AlihanCaliskanx"><text x="488" y="462" fill="#24292f" xml:space="preserve"><tspan class="key">X</tspan> <tspan class="cc">................</tspan> <tspan class="val">AlihanCaliskanx</tspan></text></a>
 <a href="https://discord.com/users/370240411395948546"><text x="488" y="482" fill="#24292f" xml:space="preserve"><tspan class="key">Discord</tspan> <tspan class="cc">..........</tspan> <tspan class="val">370240411395948546</tspan></text></a>
 <text x="488" y="522" fill="#24292f" font-weight="bold">- GitHub Stats -</text>
-<text x="488" y="542" fill="#24292f" xml:space="preserve"><tspan class="key">Repos</tspan> <tspan class="cc">............</tspan> <tspan class="val">45 {Contributed: 12}</tspan></text>
+<text x="488" y="542" fill="#24292f" xml:space="preserve"><tspan class="key">Repos</tspan> <tspan class="cc">............</tspan> <tspan class="val">45 {Contributed: 2}</tspan></text>
 <text x="488" y="562" fill="#24292f" xml:space="preserve"><tspan class="key">Stars</tspan> <tspan class="cc">............</tspan> <tspan class="val">2 | Followers: 11</tspan></text>
-<text x="488" y="582" fill="#24292f" xml:space="preserve"><tspan class="key">Commits</tspan> <tspan class="cc">..........</tspan> <tspan class="val">1,046</tspan></text>
-<text x="488" y="602" fill="#24292f" xml:space="preserve"><tspan class="key">Lines</tspan> <tspan class="cc">............</tspan> <tspan class="val">617,142</tspan> <tspan class="cc">(</tspan><tspan class="add">690,813++</tspan><tspan class="cc">, </tspan><tspan class="del">73,671--</tspan><tspan class="cc">)</tspan></text>
+<text x="488" y="582" fill="#24292f" xml:space="preserve"><tspan class="key">Commits</tspan> <tspan class="cc">..........</tspan> <tspan class="val">313</tspan></text>
+<text x="488" y="602" fill="#24292f" xml:space="preserve"><tspan class="key">Lines</tspan> <tspan class="cc">............</tspan> <tspan class="val">621,541</tspan> <tspan class="cc">(</tspan><tspan class="add">695,392++</tspan><tspan class="cc">, </tspan><tspan class="del">73,851--</tspan><tspan class="cc">)</tspan></text>
 </svg>
