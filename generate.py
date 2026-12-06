@@ -58,14 +58,14 @@ PROFILE = [
     ("Hobby.SW",  "autonomous systems, dotfiles"),
     ("Hobby.HW",  "STM32, Raspberry Pi"),
     (),
-    ("Work",      "alihancaliskan@workmail.com"),
+    ("Work",      "alihancaliskan.contact@gmail.com"),
     ("LinkedIn",  "alihan-caliskan"),
     ("X",         "AlihanCaliskanx"),
     ("Discord",   "370240411395948546"),
 ]
 
 LINKS = {
-    "Work":     "mailto:alihancaliskan@workmail.com",
+    "Work":     "mailto:alihancaliskan.contact@gmail.com",
     "LinkedIn": "https://linkedin.com/in/alihan-caliskan",
     "X":        "https://x.com/AlihanCaliskanx",
     "Discord":  "https://discord.com/users/370240411395948546",
