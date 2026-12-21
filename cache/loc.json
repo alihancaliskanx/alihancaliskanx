@@ -22,7 +22,7 @@
  "AuraForge": {
   "add": 36748,
   "del": 2498,
-  "pushedAt": "2026-12-13T21:50:32Z"
+  "pushedAt": "2026-12-20T20:40:27Z"
  },
  "AuraLink": {
   "add": 0,
@@ -163,7 +163,7 @@
  "alihancaliskanx": {
   "add": 1392,
   "del": 792,
-  "pushedAt": "2026-12-19T09:43:21Z"
+  "pushedAt": "2026-12-20T09:48:15Z"
  },
  "am32_firmware": {
   "add": 5328,
@@ -200,6 +200,41 @@
   "add": 28504,
   "del": 16679,
   "pushedAt": "2026-12-19T22:03:02Z"
+ },
+ "foxglove-mavlink-dvl-sonar": {
+  "add": 7183,
+  "del": 0,
+  "pushedAt": "2026-12-20T20:26:02Z"
+ },
+ "foxglove-mavlink-gimbal-control": {
+  "add": 7163,
+  "del": 4,
+  "pushedAt": "2026-12-20T20:26:12Z"
+ },
+ "foxglove-mavlink-marine-hud": {
+  "add": 7477,
+  "del": 390,
+  "pushedAt": "2026-12-20T20:26:30Z"
+ },
+ "foxglove-mavlink-mission-status": {
+  "add": 7067,
+  "del": 0,
+  "pushedAt": "2026-12-20T20:26:42Z"
+ },
+ "foxglove-mavlink-param-tuner": {
+  "add": 6990,
+  "del": 0,
+  "pushedAt": "2026-12-20T20:26:49Z"
+ },
+ "foxglove-mavlink-vehicle-control": {
+  "add": 7106,
+  "del": 0,
+  "pushedAt": "2026-12-20T20:26:59Z"
+ },
+ "foxglove-thruster-monitor": {
+  "add": 7255,
+  "del": 0,
+  "pushedAt": "2026-12-20T20:27:20Z"
  },
  "freelancer_agency": {
   "add": 6463,
