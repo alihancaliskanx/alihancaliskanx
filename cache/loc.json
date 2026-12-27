@@ -163,7 +163,7 @@
  "alihancaliskanx": {
   "add": 1392,
   "del": 792,
-  "pushedAt": "2026-12-25T11:12:56Z"
+  "pushedAt": "2026-12-26T10:41:47Z"
  },
  "am32_firmware": {
   "add": 5328,
@@ -277,10 +277,20 @@
   "empty": true,
   "pushedAt": "2026-11-17T22:46:27Z"
  },
+ "omarchy-astral-veil-theme": {
+  "add": 82,
+  "del": 0,
+  "pushedAt": "2026-12-27T09:46:46Z"
+ },
  "omarchy-bluetooth-sound-control": {
   "add": 965,
   "del": 56,
   "pushedAt": "2026-12-17T21:44:55Z"
+ },
+ "omarchy-gothic-vespers-theme": {
+  "add": 82,
+  "del": 0,
+  "pushedAt": "2026-12-27T09:46:53Z"
  },
  "omarchy-proxy-control": {
   "add": 686,
