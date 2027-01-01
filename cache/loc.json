@@ -174,7 +174,7 @@
  "alihancaliskanx": {
   "add": 1392,
   "del": 792,
-  "pushedAt": "2026-12-30T11:24:26Z"
+  "pushedAt": "2026-12-31T11:43:16Z"
  },
  "am32_firmware": {
   "add": 5328,
@@ -223,14 +223,14 @@
   "pushedAt": "2026-12-25T08:43:54Z"
  },
  "foxglove-mavlink-marine-hud": {
-  "add": 7477,
-  "del": 390,
-  "pushedAt": "2026-12-20T20:26:30Z"
+  "add": 7520,
+  "del": 426,
+  "pushedAt": "2026-12-31T13:55:32Z"
  },
  "foxglove-mavlink-mission-status": {
-  "add": 7067,
-  "del": 0,
-  "pushedAt": "2026-12-20T20:26:42Z"
+  "add": 7089,
+  "del": 23,
+  "pushedAt": "2026-12-31T13:55:37Z"
  },
  "foxglove-mavlink-param-tuner": {
   "add": 7095,
